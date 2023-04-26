@@ -33,7 +33,6 @@ Welcome to the stats lecture notes wiki! This site contains notes from various s
 
 ### Types of Data
 
-### Types of Data
 
 In statistics, data can be classified into different types based on their nature and properties. The common types of data are:
 
