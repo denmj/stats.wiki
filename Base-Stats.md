@@ -31,3 +31,20 @@ Welcome to the stats lecture notes wiki! This site contains notes from various s
 
 - **Bias** - systematic error or deviation from the truth in the data collection process or in the analysis and interpretation of data.
 
+### Types of Data
+
+### Types of Data
+
+In statistics, data can be classified into different types based on their nature and properties. The common types of data are:
+
+1. **Nominal data** - categorical data that cannot be ranked or ordered. Examples include gender, race, and color.
+
+2. **Ordinal data** - categorical data that can be ranked or ordered. Examples include education level (e.g., high school, college, graduate), income level (e.g., low, medium, high), and customer satisfaction level (e.g., very dissatisfied, somewhat dissatisfied, neutral, somewhat satisfied, very satisfied).
+
+3. **Interval data** - numerical data where the difference between values is meaningful, but there is no true zero point. Examples include temperature measured in Celsius or Fahrenheit.
+
+4. **Ratio data** - numerical data where the difference between values is meaningful, and there is a true zero point. Examples include weight, height, and time.
+
+It is important to understand the type of data being analyzed as it influences the choice of statistical methods and tests that can be used. 
+
+
