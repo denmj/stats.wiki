@@ -57,7 +57,17 @@ Some common measures used in descriptive statistics include measures of central 
 This notes briefly covers descriptive stats as the rest of the content will be dedicated to inference stats.
 
 
-The Mean = mean = (sum of all values) / (number of values)
+**The Mean**: 
+
+$$ \bar{x} = \frac{\sum_{i=1}^{n} x_i}{n} $$
+
+Where:
+
+- $n$ is the total number of values in the dataset
+- $x_i$ is the value of the i-th observation in the dataset
+- $\sum_{i=1}^{n} x_i$ is the sum of all values in the dataset
+
+
 
 
 
