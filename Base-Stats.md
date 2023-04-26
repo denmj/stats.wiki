@@ -57,7 +57,7 @@ Some common measures used in descriptive statistics include measures of central 
 This notes briefly covers descriptive stats as the rest of the content will be dedicated to inference stats.
 
 
-**The Mean**: 
+**Mean**: 
 
 $$ \bar{x} = \frac{\sum_{i=1}^{n} x_i}{n} $$
 
@@ -67,7 +67,13 @@ Where:
 - $x_i$ is the value of the i-th observation in the dataset
 - $\sum_{i=1}^{n} x_i$ is the sum of all values in the dataset
 
+**Median**
 
+**Mode**
+
+**Variance**
+
+**Standard Deviation**
 
 
 
