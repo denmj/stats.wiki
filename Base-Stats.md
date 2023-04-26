@@ -46,4 +46,15 @@ In statistics, data can be classified into different types based on their nature
 
 It is important to understand the type of data being analyzed as it influences the choice of statistical methods and tests that can be used. 
 
+## Lecture 2: Descriptive stats
+
+Descriptive statistics is the branch of statistics that deals with the collection, analysis, and presentation of data in a meaningful way. It involves summarizing and describing the important features of a dataset, such as the central tendency, variability, and distribution of the data.
+
+The purpose of descriptive statistics is to provide a clear and concise summary of the data, which can help researchers and analysts make informed decisions and draw valid conclusions. This is done by using various measures and graphical tools that can provide insights into the data and highlight important patterns and trends.
+
+Some common measures used in descriptive statistics include measures of central tendency (e.g., mean, median, mode), measures of variability (e.g., range, variance, standard deviation), and measures of shape (e.g., skewness, kurtosis). Graphical tools such as histograms, box plots, and scatter plots can also be used to visualize the data and identify important features.
+
+This notes briefly covers descriptive stats as the rest of the content will be dedicated to inference stats.
+
+
 
