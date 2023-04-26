@@ -4,3 +4,11 @@ Welcome to the stats lecture notes wiki! This site contains notes from various s
 
 
 ## Lecture 1: Introduction to Stats
+
+### Key definitions
+
+- **Data** - any observation that have been collected. 
+
+- **Population** - is a complete set of observed data.
+
+- **Sample** - subset of the population.
