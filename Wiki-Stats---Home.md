@@ -1,3 +1,2 @@
-Welcome to the stats wiki!
-
+# Wiki Stats
 
