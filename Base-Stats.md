@@ -57,4 +57,7 @@ Some common measures used in descriptive statistics include measures of central 
 This notes briefly covers descriptive stats as the rest of the content will be dedicated to inference stats.
 
 
+The Mean = mean = (sum of all values) / (number of values)
+
+
 
