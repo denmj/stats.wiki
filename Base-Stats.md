@@ -28,3 +28,6 @@ Welcome to the stats lecture notes wiki! This site contains notes from various s
 - **p-value** - the probability of obtaining a sample statistic as extreme or more extreme than the one observed, assuming the null hypothesis is true.
 
 - **Confidence interval** - a range of values calculated from a sample that is likely to contain the true population parameter with a specified level of confidence.
+
+- **Bias** - systematic error or deviation from the truth in the data collection process or in the analysis and interpretation of data.
+
