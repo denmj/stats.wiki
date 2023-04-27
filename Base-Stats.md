@@ -75,6 +75,18 @@ Where:
 
 **Standard Deviation**
 
+SD measures the average distance of data values from the mean.
+
+$$ s = \sqrt{\frac{\sum_{i=1}^{n}(x_i - \bar{x})^2}{n-1}} $$
+
+Where:
+
+- $n$ is the number of observations in the sample
+- $x_i$ is the value of the i-th observation in the sample
+- $\bar{x}$ is the sample mean
+- $\sum_{i=1}^{n}(x_i - \bar{x})^2$ is the sum of squared differences between each observation and the sample mean
+
+
 **Percentiles and Quartiles**
 
 
