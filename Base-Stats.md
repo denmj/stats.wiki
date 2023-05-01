@@ -87,9 +87,15 @@ Where:
 - $\sum_{i=1}^{n}(x_i - \bar{x})^2$ is the sum of squared differences between each observation and the sample mean
 
 
-**Percentiles and Quartiles**
+**Relative Position of data** 
 
+Z-score is a stat measure that indicates how many std.div an observed data / value is from the mean of a population. 
 
+In other words, the z-score tells you how far a given data point is from the average of all the data points, in terms of the standard deviation of the population.
+
+A positive z-score means that the data point is above the mean, while a negative z-score means that it is below the mean. The further a data point is from the mean in terms of standard deviation, the higher its absolute z-score will be.
+
+$$ z = \frac{x - \mu}{\sigma} $$
 
 
 
