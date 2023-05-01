@@ -98,5 +98,8 @@ A positive z-score means that the data point is above the mean, while a negative
 $$ z = \frac{x - \mu}{\sigma} $$
 
 
+## Lecture 3: Basics of Prob / Intro into RV
+
+
 
 
